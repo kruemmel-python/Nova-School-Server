@@ -1,2 +1,2 @@
-pywinpty>=3.0.3; platform_system == "Windows"
+pywinpty>=3.0.5; platform_system == "Windows"
 Pillow>=10.0.0
